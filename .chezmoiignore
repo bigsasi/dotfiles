@@ -2,6 +2,12 @@ README.md
 .git
 .gitignore
 .chezmoiroot
+.config/agents.env
+.openclaw/**
+.claude/**
+.gemini/**
+!.gemini
+!.gemini/GEMINI.md
 {{- if eq .chezmoi.os "windows" }}
 install_tools.sh
 .bash_aliases
